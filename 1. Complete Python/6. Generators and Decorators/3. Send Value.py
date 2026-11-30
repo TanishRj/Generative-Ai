@@ -4,7 +4,7 @@ def car_order():
     order = yield
     while True:
         print(f"Booking: {order}")
-        # If any order comes up after previous one
+        If any order comes up after previous one
         order = yield
 
 car = car_order()
