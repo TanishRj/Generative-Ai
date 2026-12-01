@@ -12,4 +12,4 @@ next(car) # Start Generator
 
 # Sends value to yield
 car.send("BMW")
-car.send("Audi")
+# car.send("Audi")
