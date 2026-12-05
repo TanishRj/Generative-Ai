@@ -28,7 +28,7 @@ def bike_showroom():
         print("Showroom closed")
 
 # Creating generator
-# bike = bike_showroom()
+bike = bike_showroom()
 # Starting generator
 print(next(bike))
 # Closing generator
