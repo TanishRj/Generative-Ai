@@ -23,7 +23,7 @@ for cars in all_cars():
 def bike_showroom():
     try:
         while True:
-            # order = yield "Waiting for bike order"
+            order = yield "Waiting for bike order"
     except:
         print("Showroom closed")
 
